@@ -1,0 +1,58 @@
+:root {
+  --navy: #030f23;
+  --navy2: #071a3e;
+  --blue: #1354a8;
+  --blue-bright: #1e6fd4;
+  --blue-glow: #3b8cff;
+  --accent: #f04e2b;
+  --white: #f5f8ff;
+  --gray: #8fa3c0;
+  --light-bg: #e8eef8;
+
+  /* Aurora Colors */
+  --aurora-1: #00d2ff;
+  --aurora-2: #3a7bd5;
+  --aurora-3: #1354a8;
+  --aurora-4: #030f23;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(12px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  overflow-x: hidden;
+  cursor: none; /* Hide default cursor */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--navy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--blue-bright);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--blue-glow);
+}
